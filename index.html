@@ -1,219 +1,218 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ExamGoEasy | Classes, homework and tests for private tutors. Launching soon.</title>
-  <meta name="description" content="ExamGoEasy is a platform for private tutors. Schedule classes, set homework and run tests, and let the system check the work and share results. Launching soon.">
-  <meta name="theme-color" content="#06525c">
-  <meta property="og:title" content="ExamGoEasy | Classes, homework and tests for private tutors">
-  <meta property="og:description" content="Schedule classes, set homework and run tests, all from one place. Launching soon.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="384x384">
-  <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <script>
-    (function () {
-      var r = document.documentElement;
-      r.classList.add('js');
-      try {
-        var force = location.search.indexOf('intro') > -1;
-        var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (!calm && (force || !sessionStorage.getItem('ege-intro'))) {
-          sessionStorage.setItem('ege-intro', '1');
-          r.classList.add('has-intro');
-        }
-      } catch (e) {}
-    })();
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
-</head>
-<body>
-
-<div class="intro" aria-hidden="true">
-  <svg viewBox="0 0 71 52" focusable="false"><path d="M0 0L11 0L11 52L0 52Z"/><path d="M17 0L71 0L62 12L17 12Z"/><path d="M17 18L60 18L51 30L17 30Z"/><path d="M17 36L49 36L40 48L17 48Z"/></svg>
-</div>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6fb">
+<title>ExamGoEasy</title>
+<meta name="description" content="Join our first free NEET 2027 test series with timed part tests, full mocks and detailed score analysis.">
+<link rel="icon" href="assets/favicon.svg?v=3">
+<link rel="preload" href="assets/fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="assets/polish.css">
+<script src="main.js" defer></script>
+<script defer src="assets/three.js"></script><script defer src="assets/gsap.js"></script><script defer src="assets/scroll.js"></script><script defer src="assets/world.js"></script><link rel="stylesheet" href="assets/attempt.css"><link rel="stylesheet" href="assets/choreography.css"><script defer src="assets/choreography.js"></script><script defer src="assets/room.js"></script><script defer src="assets/journey.js"></script></head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7a1.5 1.5 0 0 1 2.25-1.3l12 7.3a1.52 1.52 0 0 1 0 2.6l-12 7.3A1.5 1.5 0 0 1 6 19.3Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
 </svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#top" class="brand"><img src="assets/logo.svg" alt="ExamGoEasy" width="222" height="30"></a>
+<nav id="nav"><a href="#why">Why ExamGoEasy?</a><a href="#schedule">Schedule</a><a href="#neet">Test types</a><a href="#analysis">Your results</a><a href="#faq">FAQ</a></nav>
+<a class="btn login" href="https://test.examgoeasy.com/" target="_blank" rel="noopener noreferrer">Login <svg class="diag"><use href="#arrow"/></svg></a>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button>
+</div><div class="scroll-track" aria-hidden="true"></div></header>
+<main id="main">
+<section class="hero"><div class="intro wrap">
+<div class="pitch">
+<div class="presenter">ExamGoEasy presents</div>
+<h1>Free NEET 2027<br><span>Test Series<svg viewBox="0 0 250 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14Q100 -3 246 8Q147 6 43 16" /></svg></span></h1>
+<div class="series-line">9 part tests and 11 full mocks with NTA-level questions.</div>
+<p class="motto">
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 13l6 6L21 5"/></svg>Know where you stand.</span>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 13l6 6L21 5"/></svg>Understand your mistakes.</span>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3 13l6 6L21 5"/></svg>Practise what matters.</span>
+</p>
+<div class="actions"><a class="btn" data-signup href="https://docs.google.com/forms/d/e/1FAIpQLSdCiEmLLD3NHVmQJOQKKZrz3FSlKs5JCT6--095FPLRja2mJA/viewform?usp=header" target="_blank" rel="noopener noreferrer">Sign up for free <svg><use href="#arrow"/></svg></a><a class="btn secondary" href="https://test.examgoeasy.com/" target="_blank" rel="noopener noreferrer">Login <svg class="diag" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="stage">
+<svg class="sky" viewBox="0 0 600 570" aria-hidden="true">
+<defs><path id="spark" d="M0 -15 Q1 -1 13 0 Q1 1 0 15 Q-1 1 -13 0 Q-1 -1 0 -15Z"/></defs>
+<g class="tracks">
+<ellipse cx="300" cy="285" rx="305" ry="174" transform="rotate(-32 300 285)"/>
+<ellipse cx="300" cy="285" rx="301" ry="179" transform="rotate(34 300 285)" stroke-dasharray="2 7"/>
+<circle cx="300" cy="285" r="245" stroke-dasharray="1 8"/>
+</g>
+<g class="starlight"><use href="#spark" x="144" y="94"/><use href="#spark" x="541" y="298"/><use href="#spark" x="388" y="498"/></g>
+<g class="moons"><circle cx="300" cy="40" r="4"/><circle cx="300" cy="530" r="3"/></g>
+</svg><canvas data-model="paper" aria-hidden="true"></canvas>
+</div></div><aside class="wrap release" aria-labelledby="test-name">
+<div class="release-info">
+<div class="date-stamp" aria-hidden="true"><span id="release-month">Dec</span><b id="release-day">31</b></div>
+<div><div class="release-heading"><h2 id="test-name">NEET Part Test 1</h2><span id="test-status">Up next</span></div>
+<time id="test-date">31 Dec 2026 · 5:00 AM IST</time></div>
+</div>
+<div id="countdown" class="release-clock" role="timer" aria-label="Time until the test opens" aria-live="off">
+<div><b>00</b>Days</div><div><b>00</b>Hours</div><div><b>00</b>Mins</div><div><b>00</b>Secs</div>
+</div>
+<a id="test-login" hidden href="https://test.examgoeasy.com/" target="_blank" rel="noopener noreferrer">Open student portal ↗</a>
+<a id="syllabus" href="#schedule">View syllabus <svg><use href="#arrow"/></svg></a>
+</aside>
+<div class="wrap portal-intro"><h2>Explore the student portal</h2><p>Take computer-based tests in the NEET format and review each attempt with our <a class="engine-link" href="#analysis">next-gen analytics engine</a>.</p></div><div class="portal-linkage" aria-hidden="true"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 6H325C475 6 415 78 565 78H600"/><path d="M1200 6H875C725 6 785 78 635 78H600"/><path d="M600 2V78"/></svg></div><div class="portal-run"><figure class="showcase wrap" id="portal">
+<div class="portal-device"><div class="frame">
+<div class="tools"><div class="portal-label"><svg class="portal-icon" viewBox="0 0 72 52" aria-hidden="true"><path d="M0 0H11V52H0ZM17 0H71L62 12H17ZM17 18H60L51 30H17ZM17 36H49L40 48H17Z"/></svg>Student portal</div>
+<div class="switch" role="group" aria-label="Student portal views">
+<button data-screen="live" aria-pressed="true">Today</button><button data-screen="library" aria-pressed="false">Tests</button><button data-screen="insights" aria-pressed="false">Analysis</button>
+</div>
+<div class="player"><button class="zoom" aria-label="Expand student portal image"><svg><use href="#expand"/></svg></button></div><div class="progress" aria-hidden="true"></div></div>
+<button class="shot" aria-label="Enlarge Today screen"><picture><source media="(max-width:600px)" srcset="assets/live-mobile.png" width="430" height="870"><img width="1440" height="960" fetchpriority="high" src="assets/live.png" alt="Today in the student portal with NEET Part Test 1 live, a weekly planner and upcoming tests"></picture></button>
+</div>
+<img class="portal-base" src="assets/laptop-base.svg" alt="" width="1000" height="112"></div>
+</figure></div></section>
+<section id="why" aria-labelledby="why-title">
+<div class="wrap block reasons">
+<div class="story-text">
+<div class="kicker">Why ExamGoEasy?</div>
+<h2 id="why-title">How ready are you <br>for NEET 2027?</h2>
+<div class="benefits" role="group" aria-label="Explore the test series">
+<button aria-pressed="true" aria-controls="feature-0"><small>01</small>Test your preparation</button>
+<button aria-pressed="false" aria-controls="feature-1"><small>02</small>Practise with NEET-level questions</button>
+<button aria-pressed="false" aria-controls="feature-2"><small>03</small>Experience an NTA-style test interface</button>
+<button aria-pressed="false" aria-controls="feature-3"><small>04</small>Find your weak topics</button>
+</div>
+<div class="book-copy">
+<p id="feature-0" >See where you stand across Physics, Chemistry and Biology with 9 part tests and 11 full mocks. All 20 are free.</p>
+<p id="feature-1" hidden>Can you apply what you’ve studied? Try NEET-level questions on the chapters you’ve covered, then work up to a full paper.</p>
+<p id="feature-2" hidden>Watch the timer, save your answers and mark questions for review. Practise deciding when to move on and when to come back.</p>
+<p id="feature-3" hidden>See which topics cost you marks and where you spent the most time. Review the missed questions before your next mock.</p>
+</div>
+<div class="story-foot"><a href="#schedule">See all 20 tests <svg><use href="#arrow"/></svg></a></div>
+</div>
+<div class="cinema" aria-hidden="true"><div class="book-stack">
+<div class="folio" data-layer="0"><div class="publisher">ExamGoEasy</div><strong>NEET 2027</strong><span>Practice Test 7 · Scorecard</span>
+<div class="folio-score">30 <small>/ 60</small></div>
+<div class="folio-stat">Physics<b>9 / 20</b></div><div class="folio-stat">Chemistry<b>14 / 20</b></div><div class="folio-stat">Biology<b>7 / 20</b></div>
+<div class="folio-foot">9 part tests · 11 full mocks</div></div>
+<div class="folio" data-layer="1"><div class="publisher">ExamGoEasy</div><strong>Physics</strong><span>Units and dimensions</span>
+<div class="folio-prompt">Which pair of physical quantities has the same dimensions?</div>
+<div class="folio-choice"><b>A</b>Torque and work</div><div class="folio-choice"><b>B</b>Power and force</div><div class="folio-choice"><b>C</b>Impulse and pressure</div><div class="folio-choice"><b>D</b>Energy and angular momentum</div>
+<div class="folio-foot">Single correct answer</div></div>
+<div class="folio" data-layer="2"><div class="publisher">ExamGoEasy</div><strong>Exam room</strong><span>Time remaining</span><div class="mini-clock">49:59</div>
+<div class="mini-palette"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i></div>
+<div class="folio-key"><span>Review</span><span>Saved</span></div><div class="folio-foot">Save &amp; Next →</div></div>
+<div class="folio" data-layer="3"><div class="publisher">ExamGoEasy</div><strong>Weak topics</strong><span>Practice Test 7 · Marks lost</span>
+<div class="folio-loss"><div class="folio-stat">Cell structure<b>−8</b></div><i></i></div><div class="folio-loss"><div class="folio-stat">Motion and vectors<b>−7</b></div><i></i></div><div class="folio-loss"><div class="folio-stat">Mole calculations<b>−6</b></div><i></i></div>
+<div class="folio-foot">Revise cell structure first</div></div>
+</div></div></div></section>
+<section class="wrap block schedule" id="schedule">
+<div class="planner-head"><div class="planner-intro"><div class="kicker">NEET UG 2027</div><h2>Test schedule</h2>
+<div class="schedule-head"><p>31 December 2026 – 29 April 2027<br>All 20 tests open at 5:00 AM IST on their scheduled dates.</p>
+<a href="https://drive.google.com/file/d/19KkJLJI5ikwc16tYeepJqaKbstBGU1UN/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn secondary">Open schedule PDF <svg class="diag"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="planner-art">
+<div class="planner-book">
+<div class="planner-rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="planner-leaf" aria-hidden="true"></div>
+<div class="planner-month" role="group" aria-label="Select a scheduled test"></div>
+</div>
+</div></div>
+<div class="schedule-tabs" role="group" aria-label="Select test schedule"><button aria-pressed="true">Part tests · 9</button><button aria-pressed="false">Full syllabus · 11</button></div>
+<div id="papers"></div></section>
+<section class="wrap block series" id="neet">
 
-<a class="skip" href="#top">Skip to content</a>
-
-<header class="bar">
-  <a class="mark" href="#top" aria-label="ExamGoEasy, back to the top"><img src="assets/logo-paper.svg" alt="ExamGoEasy" width="421" height="120"></a>
-  <nav class="bar__nav" aria-label="Page sections">
-    <a href="#product">Product</a>
-    <a href="#features">Features</a>
-    <a href="#hours">Time saved</a>
-    <a href="#week">Your week</a>
-  </nav>
-  <a class="btn btn--paper" href="#notify">Notify me</a>
-</header>
-
-<main id="top">
-
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="art art--hero" aria-hidden="true">
-      <svg class="shape c-sun" viewBox="0 0 96 36" style="--x:6%;--y:14%;--w:120px;--r:-8deg;--n:1" focusable="false"><use href="assets/memphis.svg#squiggle"/></svg>
-      <svg class="shape c-coral spin" viewBox="0 0 48 48" style="--x:22%;--y:26%;--w:44px;--r:0deg;--n:2" focusable="false"><use href="assets/memphis.svg#plus"/></svg>
-      <svg class="shape c-sky" viewBox="0 0 60 60" style="--x:3%;--y:40%;--w:64px;--r:0deg;--n:3" focusable="false"><use href="assets/memphis.svg#dots"/></svg>
-      <svg class="shape c-coral" viewBox="0 0 80 40" style="--x:80%;--y:12%;--w:100px;--r:14deg;--n:4" focusable="false"><use href="assets/memphis.svg#half"/></svg>
-      <svg class="shape c-sun spin" viewBox="0 0 64 64" style="--x:92%;--y:26%;--w:56px;--r:0deg;--n:5" focusable="false"><use href="assets/memphis.svg#ring"/></svg>
-      <svg class="shape c-sky" viewBox="0 0 64 56" style="--x:74%;--y:30%;--w:56px;--r:14deg;--n:6" focusable="false"><use href="assets/memphis.svg#tri"/></svg>
-      <svg class="shape c-paper" viewBox="0 0 71 52" style="--x:88%;--y:8%;--w:56px;--r:-6deg;--n:7" focusable="false"><use href="assets/memphis.svg#bars"/></svg>
-      <svg class="fig fig--tutor" viewBox="0 0 260 490" focusable="false"><use href="assets/memphis.svg#tutor"/></svg>
-      <svg class="fig fig--student" viewBox="0 0 260 500" focusable="false"><use href="assets/memphis.svg#student"/></svg>
-    </div>
-    <div class="sheet" data-tilt>
-      <h1 id="hero-title" class="sheet__title">
-        <span class="line"><span class="line__in" style="--i:0">Teach. We’ll</span></span>
-        <span class="line line--r"><span class="line__in" style="--i:1">handle <span class="hl">the rest.</span></span></span>
-      </h1>
-      <p class="sheet__lead" data-reveal style="--i:2">Launching soon: the platform where private tutors run classes, homework and tests from one place, and get their evenings back.</p>
-      <ul class="tasks" aria-label="What ExamGoEasy will do for you">
-        <li data-reveal style="--i:3"><button class="task" role="checkbox" aria-checked="false" data-auto="0"><svg class="task__box" aria-hidden="true"><use href="#tick"/></svg><span>Class scheduled</span></button></li>
-        <li data-reveal style="--i:4"><button class="task" role="checkbox" aria-checked="false" data-auto="1"><svg class="task__box" aria-hidden="true"><use href="#tick"/></svg><span>Assignment checked</span></button></li>
-        <li data-reveal style="--i:5"><button class="task" role="checkbox" aria-checked="false" data-auto="2"><svg class="task__box" aria-hidden="true"><use href="#tick"/></svg><span>Test graded</span></button></li>
-        <li data-reveal style="--i:6"><button class="task" role="checkbox" aria-checked="false" data-auto="3"><svg class="task__box" aria-hidden="true"><use href="#tick"/></svg><span>Results shared</span></button></li>
-        <li data-reveal style="--i:7"><button class="task task--wait" role="checkbox" aria-checked="false"><svg class="task__box" aria-hidden="true"><use href="#tick"/></svg><span>Your evening is free</span></button></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="product" id="product" aria-labelledby="product-title">
-    <h2 id="product-title" class="head" data-reveal style="--i:0">One place for the <span class="hl">whole class.</span></h2>
-    <p class="product__lead" data-reveal style="--i:1">Schedule classes, set homework, run tests and share results, all from one screen.</p>
-    <figure class="shot" data-ui data-reveal style="--i:2">
-      <div class="art art--product" aria-hidden="true">
-        <svg class="shape c-sky" viewBox="0 0 60 60" style="--x:94%;--y:90%;--w:64px;--r:0deg;--n:1" focusable="false"><use href="assets/memphis.svg#dots"/></svg>
-        <svg class="shape c-coral spin" viewBox="0 0 64 64" style="--x:1%;--y:94%;--w:48px;--r:0deg;--n:2" focusable="false"><use href="assets/memphis.svg#ring"/></svg>
-        <svg class="shape c-sun" viewBox="0 0 96 36" style="--x:42%;--y:98%;--w:100px;--r:-6deg;--n:3" focusable="false"><use href="assets/memphis.svg#squiggle"/></svg>
-        <svg class="fig fig--student" viewBox="0 0 260 500" focusable="false"><use href="assets/memphis.svg#student"/></svg>
-        <svg class="fig fig--tutor" viewBox="0 0 260 490" focusable="false"><use href="assets/memphis.svg#tutor"/></svg>
-      </div>
-      <img class="shot__img" src="assets/shots/dashboard.webp" width="2400" height="1520" alt="The ExamGoEasy tutor dashboard: student, teacher and batch counts, today’s classes and upcoming exams" loading="lazy" decoding="async">
-    </figure>
-  </section>
-
-  <section class="features" id="features" aria-labelledby="features-title">
-    <h2 id="features-title" class="head" data-reveal style="--i:0">Three big jobs, <span class="hl">off your plate.</span></h2>
-    <div class="caps">
-      <article class="cap cap--teal">
-        <h3 class="cap__title">Classes that start on time.</h3>
-        <p class="cap__text">Set your timetable once. Students get the class link and a reminder, so you never have to call anyone.</p>
-        <img class="cap__shot" src="assets/shots/schedule.webp" width="1624" height="848" alt="The Schedule class page: a list of upcoming classes with batch, time, status and a Start class button" loading="lazy" decoding="async">
-        <div class="cap__art" aria-hidden="true">
-          <svg class="shape c-sun" viewBox="0 0 96 36" style="--x:10%;--y:4%;--w:90px;--r:-8deg;--n:1" focusable="false"><use href="assets/memphis.svg#squiggle"/></svg>
-          <svg class="shape c-coral spin" viewBox="0 0 48 48" style="--x:74%;--y:16%;--w:36px;--r:0deg;--n:2" focusable="false"><use href="assets/memphis.svg#plus"/></svg>
-          <svg class="fig fig--tutor" viewBox="0 0 260 490" focusable="false"><use href="assets/memphis.svg#tutor"/></svg>
-        </div>
-      </article>
-      <article class="cap cap--paper">
-        <h3 class="cap__title">Homework that gets checked for you.</h3>
-        <p class="cap__text">Set the work and the deadline. Objective answers are marked as students submit, and you see who is still missing.</p>
-        <img class="cap__shot" src="assets/shots/assignment.webp" width="1624" height="848" alt="The Assignment page: homework across batches with due dates and open status" loading="lazy" decoding="async">
-        <div class="cap__art" aria-hidden="true">
-          <svg class="shape c-coral" viewBox="0 0 80 40" style="--x:8%;--y:6%;--w:80px;--r:10deg;--n:1" focusable="false"><use href="assets/memphis.svg#half"/></svg>
-          <svg class="shape c-sky spin" viewBox="0 0 64 64" style="--x:76%;--y:12%;--w:44px;--r:0deg;--n:2" focusable="false"><use href="assets/memphis.svg#ring"/></svg>
-          <svg class="fig fig--student" viewBox="0 0 260 500" focusable="false"><use href="assets/memphis.svg#student"/></svg>
-        </div>
-      </article>
-      <article class="cap cap--surface">
-        <h3 class="cap__title">Tests graded in seconds.</h3>
-        <p class="cap__text">Build a test, set the timer, and students take it on any device. Scores are ready the moment they finish.</p>
-        <img class="cap__shot" src="assets/shots/test.webp" width="1624" height="804" alt="The Tests page: published and scheduled tests with duration, questions and marks" loading="lazy" decoding="async">
-        <div class="cap__art" aria-hidden="true">
-          <svg class="shape c-sun" viewBox="0 0 96 36" style="--x:8%;--y:4%;--w:84px;--r:6deg;--n:1" focusable="false"><use href="assets/memphis.svg#zigzag"/></svg>
-          <svg class="shape c-sky" viewBox="0 0 64 56" style="--x:78%;--y:14%;--w:44px;--r:12deg;--n:2" focusable="false"><use href="assets/memphis.svg#tri"/></svg>
-          <svg class="fig fig--tutor" viewBox="0 0 260 490" focusable="false"><use href="assets/memphis.svg#tutor"/></svg>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="hours" id="hours" aria-labelledby="hours-title">
-    <h2 id="hours-title" class="head" data-reveal style="--i:0">Get your <span class="hl">evenings</span> back.</h2>
-    <div class="calc" role="group" aria-labelledby="hours-title" data-reveal style="--i:1">
-      <label class="ctl"><span class="ctl__name">How many students do you teach?</span><output class="ctl__val" for="c-students">24</output><input id="c-students" type="range" min="1" max="200" value="24" data-calc="students"></label>
-      <label class="ctl"><span class="ctl__name">Tests per month</span><output class="ctl__val" for="c-tests">4</output><input id="c-tests" type="range" min="1" max="20" value="4" data-calc="tests"></label>
-      <label class="ctl"><span class="ctl__name">Minutes to check one paper</span><output class="ctl__val" for="c-mins">4</output><input id="c-mins" type="range" min="1" max="15" value="4" data-calc="mins"></label>
-      <div class="result" aria-live="polite">
-        <p class="result__big"><span class="result__num" data-out="hours">6.4</span> hours a month spent checking papers.</p>
-        <p class="result__line">That is about <span data-out="days">0.8</span> working days. ExamGoEasy is built to give that time back.</p>
-        <p class="result__note">This is an estimate based on your numbers.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="week" id="week" aria-labelledby="week-title">
-    <h2 id="week-title" class="head" data-reveal style="--i:0">Your week, <span class="hl">handled.</span></h2>
-    <ol class="days" data-reveal style="--i:1">
-      <li><span class="day">Mon</span><p>Class links reach every student.</p></li>
-      <li><span class="day">Tue</span><p>Homework is set and every student sees the deadline.</p></li>
-      <li><span class="day">Wed</span><p>The weekly test opens at 5 pm and closes by itself.</p></li>
-      <li><span class="day">Thu</span><p>Scores are in, and parents see the result.</p></li>
-      <li><span class="day">Fri</span><p>Your weekly report is ready.</p></li>
-      <li><span class="day">Sun</span><p>Nothing to check. Enjoy your day off.</p></li>
-    </ol>
-  </section>
-
-  <section class="reply" id="notify" aria-labelledby="reply-title">
-    <p class="reply__note" data-reveal style="--i:0">Be among the first tutors to try ExamGoEasy.</p>
-    <div class="card" data-reveal style="--i:1">
-      <h2 id="reply-title" class="card__title">Be <span class="hl">first</span> in line.</h2>
-      <p class="card__text">We will send one email on launch day. No spam.</p>
-      <a class="btn btn--bar" href="mailto:hello@examgoeasy.com?subject=Notify%20me%20about%20ExamGoEasy&amp;body=Hi%2C%20please%20let%20me%20know%20when%20ExamGoEasy%20launches.">Notify me at launch</a>
-    </div>
-  </section>
+<div class="room-heading"><div class="kicker">ExamGoEasy test engine</div>
+<h2>Inside the exam room</h2></div>
+<div class="choices" role="group" aria-label="Explore the exam room">
+<button aria-pressed="true" aria-controls="plan">Test engine</button>
+<button aria-pressed="false" aria-controls="plan">Part tests</button>
+<button aria-pressed="false" aria-controls="plan">Full mocks</button>
+<button aria-pressed="false" aria-controls="plan">NEET PYQs</button>
+</div>
+<div class="formats">
+<div class="room-guide">
+<div class="room-steps">
+<h3>Experience an NTA-style test interface.</h3>
+<p>Practise under timed conditions with ExamGoEasy. Use the question palette to move between questions, save answers and mark tricky ones for review.</p>
+<div role="group" aria-label="Walkthrough steps">
+<button aria-pressed="true"><small>01</small>Choose an answer<i></i></button>
+<button aria-pressed="false"><small>02</small>Save and move on<i></i></button>
+<button aria-pressed="false"><small>03</small>Return to a flagged question<i></i></button>
+</div></div>
+<div class="room-format" hidden></div>
+<button class="room-enlarge"><svg><use href="#expand"/></svg>Expand preview</button>
+</div>
+<figure id="plan" class="format-preview"><div class="device"><div class="lid">
+<button class="shot" aria-label="Enlarge the ExamGoEasy test engine">
+<picture><source media="(max-width:600px)" srcset="assets/tests-engine-mobile.png" width="430" height="870"><img src="assets/tests-engine.png" width="1440" height="960" loading="lazy" alt="ExamGoEasy Physics practice paper with a countdown, question navigation and review controls"></picture>
+<span class="pointer-mark" aria-hidden="true"><svg viewBox="0 0 28 32"><path d="M3 2L25 18L15 19L10 29Z"/></svg></span>
+</button></div><img class="keyboard" src="assets/laptop-base.svg" width="1000" height="112" alt="" aria-hidden="true"></div>
+<figcaption><span id="format-name">ExamGoEasy test engine</span></figcaption>
+</figure></div>
+</section>
+<section id="analysis" aria-labelledby="analysis-title">
+<div class="wrap replay">
+<div class="replay-kicker">Next-gen analytics engine</div>
+<h2 id="analysis-title">Your marks tell you how you did.<br><em>We show you why.</em></h2>
+<div class="replay-stage">
+<canvas aria-hidden="true"></canvas>
+<div class="pieces" aria-hidden="true"></div>
+<div class="annotations" aria-hidden="true"></div>
+</div>
+<div class="replay-copy"></div>
+<div class="replay-nav" role="group" aria-label="Explore test analysis">
+<button>Score</button><button>Topics</button><button>Time</button><button>Review</button><button>Revision</button>
+</div>
+</div>
+</section>
+<section class="wrap block revision" id="revision">
+<h2>What to revise after a mock test</h2>
+<div class="steps">
+<article><canvas data-model="lens" aria-hidden="true"></canvas><span>01</span><h3>Spot your strengths and gaps</h3><p>Compare your accuracy across topics. Mark the ones you know well and circle the mistakes that keep costing you marks.</p></article>
+<article><canvas data-model="solution" aria-hidden="true"></canvas><span>02</span><h3>Find out what went wrong</h3><p>Try each missed question again before reading the solution. Did you forget a formula, misread the question or run out of time?</p></article>
+<article><canvas data-model="target" aria-hidden="true"></canvas><span>03</span><h3>Revisit the right chapter</h3><p>Revise the concept behind your mistake. The next day, solve the question without notes and explain why your answer works.</p></article>
+</div></section>
+<section class="wrap block faq" id="faq"><h2>Questions students ask</h2>
+<div>
+<details open><summary>Is the NEET 2027 test series free?</summary><p>Yes. All 20 scheduled tests are free. The series starts on 31 December 2026 and includes 9 part tests and 11 full-length mocks.</p></details>
+<details><summary>How do I sign up?</summary><p>Choose <a data-signup href="https://docs.google.com/forms/d/e/1FAIpQLSdCiEmLLD3NHVmQJOQKKZrz3FSlKs5JCT6--095FPLRja2mJA/viewform?usp=header" target="_blank" rel="noopener noreferrer">Sign up for free</a> and complete the invitation form. If you’re selected, you’ll receive a welcome email with instructions for accessing the student portal. Already have an account? <a href="https://test.examgoeasy.com/" target="_blank" rel="noopener noreferrer">Log in</a> with your registered email address.</p></details>
+<details><summary>What information do you collect and why?</summary><p>We use your full name and email address to create your login if you’re selected. The form also asks whether you’re in Class 12 or repeating NEET, and requests your consent to join the series and receive exam updates. When you take a test, we record your answers and time spent on each question to generate your performance report.</p></details>
+<details><summary>Will the mocks follow the NEET UG pattern?</summary><p>Yes. Our full-length mocks follow the NEET UG pattern, with questions written specifically for NEET-level practice in Physics, Chemistry and Biology. Practising under timed conditions helps you build a routine for switching subjects, pacing yourself and reviewing answers.</p></details>
+<details><summary>What can I see after I submit a test?</summary><p>Once your report is available, our <a href="#analysis">next-gen analytics engine</a> lets you retrace your entire attempt. See your score, subject-wise accuracy and time spent on each question. Review correct, incorrect and skipped answers, check solutions where available and see which topics cost you the most marks.</p></details>
+<details><summary>Where can I find the syllabus for each test?</summary><p>Open the <a href="#schedule">test schedule</a> and select a date to see the syllabus for that paper. You can also <a href="https://drive.google.com/file/d/19KkJLJI5ikwc16tYeepJqaKbstBGU1UN/view?usp=sharing" target="_blank" rel="noopener noreferrer">open the full schedule and syllabus on Google Drive</a>. We’ll notify registered students if the syllabus or test dates change.</p></details>
+<details><summary>How do NEET PYQ tests work?</summary><p>Take previous years’ NEET papers as timed computer-based tests (CBTs). After each test, review your score, accuracy and time spent on each question.</p></details>
+</div></section>
+<section class="end" id="signup" aria-labelledby="signup-title">
+<div class="wrap signup-layout">
+<div class="signup-copy">
+<h2 id="signup-title">Ready for <span>NEET 2027?</span></h2>
+<p>Get 9&nbsp;part tests, 11&nbsp;full mocks and a detailed report after every attempt. All 20 tests are free.</p>
+<div class="signup-actions"><a class="btn secondary" data-signup href="https://docs.google.com/forms/d/e/1FAIpQLSdCiEmLLD3NHVmQJOQKKZrz3FSlKs5JCT6--095FPLRja2mJA/viewform?usp=header" target="_blank" rel="noopener noreferrer">Sign up for free <svg><use href="#arrow"/></svg></a>
+<a class="signup-schedule" href="#schedule">View schedule</a></div>
+<small>If you’re selected, you’ll receive a welcome email with login instructions.</small>
+</div>
+<canvas data-model="finale" aria-hidden="true"></canvas>
+</div></section>
 
 </main>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/logo.svg" alt="ExamGoEasy" width="192" height="26"></a><a href="mailto:hello@examgoeasy.com">hello@examgoeasy.com</a><a href="https://test.examgoeasy.com/" target="_blank" rel="noopener noreferrer">Login ↗</a></footer>
+<dialog id="viewer" aria-label="Image viewer"><div class="tools"><button class="scale">Zoom in</button><button class="zoom" aria-label="Close image"><svg><use href="#close"/></svg></button></div><div class="scroller"><img alt=""></div></dialog>
+</body></html>
 
-<footer class="back">
-  <svg class="scallops" aria-hidden="true" focusable="false" width="100%" height="24">
-    <defs><pattern id="scp" width="96" height="24" patternUnits="userSpaceOnUse"><circle cx="48" cy="48" r="48"/></pattern></defs>
-    <rect width="100%" height="24" fill="url(#scp)"/>
-  </svg>
-  <div class="back__panel">
-    <div class="back__msg">
-      <h2 class="back__title">See you <span class="hl">soon.</span></h2>
-      <p>ExamGoEasy is built for tutors who want to spend their time teaching, not chasing homework and marking papers. The full website opens on launch day.</p>
-      <a class="btn btn--teal" href="mailto:hello@examgoeasy.com?subject=Notify%20me%20about%20ExamGoEasy&amp;body=Hi%2C%20please%20let%20me%20know%20when%20ExamGoEasy%20launches.">Notify me at launch</a>
-    </div>
-    <div class="back__addr">
-      <div class="post" aria-hidden="true">
-        <svg class="stamp" viewBox="0 0 88 117" focusable="false">
-          <rect width="88" height="117" class="stamp__paper"/>
-          <rect x="6" y="6" width="76" height="105" class="stamp__field"/>
-          <rect x="26" y="38" width="36" height="36" class="stamp__box"/>
-          <use href="#tick" x="26" y="38" width="36" height="36" class="stamp__tick"/>
-        </svg>
-        <svg class="postmark" viewBox="0 0 160 160" focusable="false">
-          <defs><path id="pm" d="M80 80 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs>
-          <circle cx="80" cy="80" r="74" class="pm__ring"/>
-          <circle cx="80" cy="80" r="44" class="pm__ring"/>
-          <text class="pm__text"><textPath href="#pm" textLength="358" lengthAdjust="spacing">LAUNCHING SOON · LAUNCHING SOON · LAUNCHING SOON ·</textPath></text>
-          <use href="#tick" x="58" y="58" width="44" height="44" class="pm__tick"/>
-        </svg>
-      </div>
-      <a href="mailto:hello@examgoeasy.com">hello@examgoeasy.com</a>
-      <span>Launching soon</span>
-    </div>
-    <nav class="back__nav" aria-label="Footer">
-      <a href="#product">Product</a>
-      <a href="#features">Features</a>
-      <a href="#hours">Time saved</a>
-      <a href="#week">Your week</a>
-    </nav>
-    <p class="back__imprint">&copy; 2026 ExamGoEasy. Illustrations are drawn. App screens show sample data.</p>
-    <a class="back__top" href="#top">Back to the top</a>
-  </div>
-  <img class="giant" src="assets/logo-paper-tight.svg" alt="" width="357" height="64">
-</footer>
 
-</body>
-</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
